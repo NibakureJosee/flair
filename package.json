@@ -36,7 +36,7 @@
     "uid": "^2.0.1"
   },
   "scripts": {
-    "dev": "nodemon index.js",
-    "start": "nodemon index.js"
+    "dev": "node init && nodemon index.js",
+    "start": "node init && nodemon index.js"
   }
 }
